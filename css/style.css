@@ -1,0 +1,19 @@
+.navbar a{
+    margin-left: 20px;
+
+}
+
+footer {
+    background-color: #3b7fe6;
+    text-align: center;
+    padding: 10px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}   
+
+header {
+    background-color: #397ed8;
+    padding: 20px;
+    text-align: center;
+}
